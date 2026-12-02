@@ -1,0 +1,157 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #20243a;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #171b35;
+  color: white;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  font-size: 25px;
+  margin-bottom: 45px;
+}
+
+.sidebar nav p {
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  color: #b8bfd8;
+  cursor: pointer;
+}
+
+.sidebar nav p.active,
+.sidebar nav p:hover {
+  background: #30385f;
+  color: white;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #858ba2;
+}
+
+header button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #30385f;
+  color: white;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.stat-card h3 {
+  font-size: 14px;
+  color: #858ba2;
+  margin-bottom: 18px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+}
+
+.content {
+  margin-top: 30px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+}
+
+.content h2 {
+  margin-bottom: 12px;
+}
+
+.content p {
+  color: #858ba2;
+}
+
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 150px;
+    padding: 20px 10px;
+  }
+
+  .main {
+    padding: 20px 12px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+.main h1 {
+  color: #1e293b;
+}
+
+.content h2,
+.content h3 {
+  color: #334155;
+}
+
+.stat-card h2 {
+  color: #4f46e5;
+}
+
+.stat-card h3 {
+  color: #64748b;
+}
+
+.content label,
+.content th {
+  color: #475569;
+}
+
+.content p {
+  color: #475569;
+}
