@@ -4,7 +4,7 @@ The main purpose of this project is to manage customers, insurance policies, and
 
 Features
 
-* Dashboard: Displays total customers, policies, claims, and pending claims.
+* Dashboard: Displays total customers, policies, claims, and pending claims(Rule-Based Approval)
 
 * Customer Management: Add, view, search, and delete customer records.
 
